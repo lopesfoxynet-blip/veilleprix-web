@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.lopesfoxynet_blip.twa",
+        "sha256_cert_fingerprints": ["91:D4:21:8E:8C:F3:62:A3:3F:5D:93:CB:23:62:B7:E1:0A:2B:84:22:9E:32:72:EB:71:1E:E4:07:2E:85:B4:A8"]
+      }
+    }]
